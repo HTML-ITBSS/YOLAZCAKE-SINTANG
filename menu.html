@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - YOLAZCAKE Sintang</title>
+
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+  <!-- LEFT -->
+  <div class="nav-left">
+    <img src="https://lh3.googleusercontent.com/gps-cs/ACgwaOvrk66Mw6TuaNg3tG6p8G9hJq_wOTUoBmpbb3qtX0t9CN0D6K8ns6HxQUsk_xRrGiRBD__9n78mwhr3RZ7cwM3UINa2Jjzvzx2U1l8S2SP93wZa3ga4xfn1BY446aaj_CJ_6ACQYiN58RQ=w203-h304-k-no">
+    <h2>YOLAZCAKE</h2>
+  </div>
+
+  <!-- CENTER -->
+  <ul class="main-nav">
+    <li onclick="window.location.href='index.html'">Home</li>
+    <li onclick="window.location.href='menu.html'">Menu</li>
+    <li onclick="window.location.href='about.html'">About</li>
+    <li onclick="window.location.href='contact.html'">Contact</li>
+  </ul>
+
+  <!-- RIGHT -->
+  <div class="nav-right">
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">☰</div>
+    <div class="dark-btn" onclick="toggleDark()">🌙</div>
+  </div>
+
+  <!-- DROPDOWN -->
+  <div class="dropdown" id="dropdown">
+
+    <p onclick="window.location.href='about.html#story'">
+      Back Story
+    </p>
+
+    <p onclick="window.location.href='menu.html#Product'">
+      Featured Product
+    </p>
+
+    <p onclick="window.location.href='menu.html#promo'">
+      Promo
+    </p>
+
+    <p onclick="window.location.href='gallery.html#Rating'">
+      Rating
+    </p>
+
+    <p onclick="window.location.href='gallery.html#gallery'">
+      Gallery
+    </p>
+
+    <p onclick="window.location.href='about.html#team'">
+      Team
+    </p>
+
+    <p onclick="window.location.href='contact.html#location'">
+      Location
+    </p>
+
+    <p onclick="window.location.href='contact.html#contact'">
+      Contact & Sosmed
+    </p>
+
+  </div>
+
+</nav>
+
+<!-- MENU -->
+<section id="menu">
+
+  <h2>Highlights Menu</h2>
+
+  <div class="grid">
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAG6bRFPDd0lo0GuyGAxhhXRQCfWVF0e_d9VGfVnuYhwgybhhZSowl8ezacZd1ymP27QTIPv_11BMNdVvE4w-BEC9a4zPSQZY51ImSz1uic8nkSNfCtwaK1_eoiT-7iZWVaNa2sI1dniQ-lK=s483-k-no')">
+      </div>
+
+      <h3>Donut</h3>
+      <p>Donat homemade dengan bahan premium</p>
+    </div>
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAEWMxvhGIs2DDW6uW4UhiDNYqQbfIuvX7xyFRvDvBWIL1J9eh_r6VIvjTvY0TGhbq0RtzHJAzKtMZXxuvDcOSPn1Vm7HGsoIYBHM-YExJTCsTixCqy8XrP_Q5NKanJJv5avleA-5ZP3FZ42=w203-h270-k-no')">
+      </div>
+
+      <h3>Specialty Coffee</h3>
+      <p>Espresso, Latte Art, Cold Brew</p>
+    </div>
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAGRcagGGAbmK4eXmveqwH_q0vdXQLRajsEkUuGbWRRElYB1rhGQDk-Vi73_hZEcnkvP9DgMZ2A40-U_-yYBp8ICbXBJwc4mKJ_2gfMU93tr3X3O-uakETKhP-8v2ChaEPaUybujFFfx02gj=w203-h360-k-no')">
+      </div>
+
+      <h3>Dessert & Minuman</h3>
+      <p>Non-coffee & Signature Drink</p>
+    </div>
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAFyRTFJVt37RS1l6KvoZhmJdSlG8i-WzMMZAB4PxtxURDK3gl9hqcKBOT0FzNdhkIUVQU8RWZX4fI5zi_bdI5Xp0di4w9kdSVzn3panNK2_2AW2SZ7O7YF6INyWaDusZAefHgpe0WppNMPw=s846-k-no')">
+      </div>
+
+      <h3>Boutique Lantai 2</h3>
+      <p>Pakaian zaman modern & aesthetic</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PRODUK -->
+<section id="Product">
+
+  <div class="page-divider"></div>
+
+  <h2>Produk Unggulan</h2>
+
+  <div class="grid">
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs/ACgwaOvZpby3pStCuTjoXBQ1MvX_V0IjhfZPBldlXh9fal9S1_aJo0HVGcDObb2hNkpqQxzeJUBJOENR6hzlcjp2b3T8p4KCB2pG3jYV0d_vaBzXlVt91aDgo5aNbn4bS5o6r7aaIXFbx8AiyeWC=w203-h270-k-no')">
+      </div>
+
+      <h3>Trio Cake</h3>
+      <p>Chocolate indulgence cake, klepon cake, red velvet cake</p>
+    </div>
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs/ACgwaOso-b-KD3fZ88St8f8u-8yCEdPHwTyhNPEVtrUFJaFAXW7G6CUUnhIf87iWv7OwgA08vUS7LpoVnfflJqxqm9HdLI1j5imTRnjq70n2tEr7sMFmcKabuFksRGK74MmqG3kZCmsw5iKeWb26=w203-h451-k-no')">
+      </div>
+
+      <h3>Signature Latte</h3>
+      <p>Dibuat dengan biji kopi pilihan dan susu premium</p>
+    </div>
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs/ACgwaOvtRJSm48PI33kYPz5Dh6vwwL1nw8MHAvAtHoqJq6nJ-b5lCobai9y7qAZs_5moRepj__aGqPFPZjPDJngkwq2RQR3XghBp_JcKoPZ3F9KcM5towlHZDV4oHBRXlAshgkvcHnDXH89bbEQG=w203-h360-k-no')">
+      </div>
+
+      <h3>Donat</h3>
+      <p>Donat homemade dengan bahan premium</p>
+    </div>
+
+    <div class="card fade">
+      <div class="card-bg"
+      style="background-image:url('https://lh3.googleusercontent.com/gps-cs-s/APNQkAEYCxUT12Ga9M9Xzd5fDpdr5IAU467KwofdXBBgFIfK1kjxBcsWcOd6mylcFu6A3V4WwgwyCWMxgacNi9UgptFKibTCS43effHvT0qTNvW1sa7cH4Ks6KkoRAN_G7R_Ksf0GpcK1kwxZb9D=s635-k-no')">
+      </div>
+
+      <h3>Boutique Collection</h3>
+      <p>Perpaduan style, elegance, dan confidence</p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROMO -->
+<section id="promo">
+
+  <div class="page-divider"></div>
+
+  <h2>Promo Spesial</h2>
+
+  <div class="card fade" id="PromoCard">
+
+    <h3 id="HeaderDiskon">
+      Diskon 25% untuk Setiap Pembelian di Atas Rp150.000
+    </h3>
+
+    <p>
+      Berlaku untuk cake, dessert, dan minuman pilihan. Hanya di akhir pekan!
+    </p>
+
+    <button id="PromoBtn"
+onclick="window.location.href='promo.html'">
+  Ambil Promo
+</button>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+  © 2026 YOLAZCAKE Sintang • Cafe • Bakery • Boutique
+  <br>
+  Jl. Lintas Melawi, Ladang, Sintang, Kalimantan Barat
+  <br>
+  WA: 0815-7815-7888
+</div>
+
+<script src="index.js"></script>
+
+</body>
+</html>

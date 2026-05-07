@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YOLAZCAKE Sintang - Cafe • Bakery • Boutique</title>
+<link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<nav>
+  <!-- LEFT: LOGO + NAMA -->
+  <div class="nav-left">
+    <img src="https://lh3.googleusercontent.com/gps-cs/ACgwaOvrk66Mw6TuaNg3tG6p8G9hJq_wOTUoBmpbb3qtX0t9CN0D6K8ns6HxQUsk_xRrGiRBD__9n78mwhr3RZ7cwM3UINa2Jjzvzx2U1l8S2SP93wZa3ga4xfn1BY446aaj_CJ_6ACQYiN58RQ=w203-h304-k-no">
+    <h2>YOLAZCAKE</h2>
+  </div>
+
+  <!-- CENTER MENU -->
+<ul class="main-nav">
+  <li onclick="window.location.href='index.html'">Home</li>
+
+  <li onclick="window.location.href='menu.html'">
+    Menu
+  </li>
+
+  <li onclick="window.location.href='about.html'">
+    About
+  </li>
+
+  <li onclick="window.location.href='contact.html'">
+    Contact
+  </li>
+</ul>
+
+  <!-- RIGHT -->
+  <div class="nav-right">
+    <div class="hamburger" onclick="toggleMenu()" id="hamburger">☰</div>
+    <div class="dark-btn" onclick="toggleDark()">🌙</div>
+  </div>
+
+  <!-- DROPDOWN -->
+ <div class="dropdown" id="dropdown">
+
+  <p onclick="window.location.href='about.html#story'">
+    Back Story
+  </p>
+
+  <p onclick="window.location.href='menu.html#Product'">
+    Featured Product
+  </p>
+
+  <p onclick="window.location.href='menu.html#promo'">
+    Promo
+  </p>
+
+  <p onclick="window.location.href='gallery.html#Rating'">
+    Rating
+  </p>
+
+  <p onclick="window.location.href='gallery.html#gallery'">
+    Gallery
+  </p>
+
+  <p onclick="window.location.href='about.html#team'">
+    Team
+  </p>
+
+  <p onclick="window.location.href='contact.html#location'">
+    Location
+  </p>
+
+  <p onclick="window.location.href='contact.html#contact'">
+    Contact & Sosmed
+  </p>
+
+</div>
+</nav>
+
+<!-- HOME -->
+<header id="home">
+  <div class="logo-wrap">
+  <img src="https://lh3.googleusercontent.com/gps-cs/ACgwaOvrk66Mw6TuaNg3tG6p8G9hJq_wOTUoBmpbb3qtX0t9CN0D6K8ns6HxQUsk_xRrGiRBD__9n78mwhr3RZ7cwM3UINa2Jjzvzx2U1l8S2SP93wZa3ga4xfn1BY446aaj_CJ_6ACQYiN58RQ=w203-h304-k-no">
+  </div>
+  <h1 class="typing">YOLAZCAKE SINTANG</h1>
+  <p>Kuliner Premium • Bakery Homemade • Coffee Specialty • Boutique Fashion</p>
+  <button onclick="window.location.href='menu.html#Product'">
+  Jelajahi Sekarang
+</button>
+</header>
+
+<div class="footer">
+  © 2026 YOLAZCAKE Sintang • Cafe • Bakery • Boutique<br>
+  Jl. Lintas Melawi, Ladang, Sintang, Kalimantan Barat<br>
+  WA: 0815-7815-7888
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
